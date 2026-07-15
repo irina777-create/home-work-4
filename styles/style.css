@@ -32,5 +32,39 @@ html {
 body {
     background: var(--gray-100);
     margin: 0;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: "Elms Sans", sans-serif;
+}
+h1 {
+    font-size: 1.8rem;
+}
+
+.header {
+    background: var(--blue-300);
+    padding: 10px;
+}
+
+.main {
+    background: var(--white);
+    padding: 10px;
+}
+
+.footer {
+    background: var(--purple-300);
+    padding: 10px;
+}
+.ocean {
+    width: 300px;
+    min-height: 100px;
+    background-image: url("../images/ocean.jpeg");
+    background-size: cover;
+    font-family: "Elms Sans", sans-serif;
+}
+
+a {
+    color: var(--black);
+}
+
+
+a[href="https://google.com"] {
+    color: crimson;
 }
