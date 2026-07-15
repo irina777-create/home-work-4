@@ -26,89 +26,63 @@
     --pink-200: #fbcfe8;
 }
 
-* {
+*html {
+    font-size: 14px;
+}
+body {
+    background: var(--gray-100);
     margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-div p {
-    color: blue;
-}
-div p {
-    color: blue;
-}
-
-section p {
-    color: green;
-}
-
-span {
-    color: crimson;
-}
-
-div p span {
-    color: orange;
-}
-
-.first {
-    width: 100px;
-    height: 100px;
-    background: var(--blue-300);
-}
-
-.second {
-    width: 50px;
-    height: 50px;
-    background: var(--green-300);
-}
-
-.first .second {
-    background: crimson;
-}
-
-.first.special {
-    border: 2px solid crimson;
+    font-family: "Elms Sans", sans-serif;
 }
 
 
-.bread {
-    border: 1px solid black;
-    margin: 10px 0;
-}
-
-.bread p {
-    color: blue;
-}
-
-.bread>p {
-    color: green;
-}
-
-.error {
-    font-size: 0.8rem;
-    font-weight: 100;
+h1{
     color: red;
 }
 
-div.error {
+
+.blue{
     color: blue;
 }
 
-span.error {
+
+#green{
     color: green;
 }
 
-.content h4 {
-    color: crimson !important;
+
+[title]{
+    color: orange;
 }
 
-.parent {
-    border: #000000 1px solid;
-    margin: 10px 0;
-    color: crimson;
-    font-size: 2rem;
-    font-weight: bold;
-    font-style: italic;
+
+div p{
+    color: purple;
 }
 
+div > p{
+    color: red;
+}
+
+
+h1 + h2{
+    color: blue;
+}
+
+div.box{
+    padding-left: 60px;
+    padding-top: 40px;
+    background-color: var(--blue-200);
+    width: 300px;
+    height: 200px;
+}
+
+
+.text[title]{
+    color: green;
+}
+
+
+#content .note{
+    color: purple;
+}

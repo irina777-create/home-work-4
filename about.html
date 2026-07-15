@@ -3,42 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Mende+Kikakui&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="styles/about.css" />
 </head>
+<h1>CSS Селектори</h1>
+
+<p>Селектор тегу</p>
+
+<p class="blue">Селектор класу</p>
+
+<p id="green">Селектор id</p>
+
+<p title="text">Селектор атрибута</p>
+
 <div>
-    <span>всередині</span>
-    <p>Цей абзац знаходиться <span>всередині</span> div.</p>
+    <p>Вкладений селектор</p>
+</div>
+<div>
+    <p> Дочірній селектор</p>
 </div>
 
-<section>
-    <p>Цей абзац знаходиться <span>всередині</span> section.</p>
-</section>
+<h2>Послідовність селекторів</h2>
 
-<div class="first">
-    <div class="second"></div>
+<div class="box">
+    <p>Комбінація тег + клас</p>
 </div>
 
-<div class="second"></div>
+<p class="text" title="info">
+    Комбінація клас + атрибут
+</p>
 
-<div class="first special"></div>
-
-<div class="bread">
-    <p>Цей абзац безпосередньо в div.</p>
-    <section>
-        <p>Цей абзац в section, яка в div.</p>
-    </section>
-    <p>Цей абзац безпосередньо в div.</p>
+<div id="content">
+    <p class="note">
+        Комбінація id + вкладеність + клас
+    </p>
 </div>
 
-<div class="content">
-    <h4 style="color: green">
-        Цей заголовок h4 знаходиться <span>всередині</span> body.
-    </h4>
-</div>
-
-<div class="parent">
-    Батьківський текст
-    <p class="child">Дочірній текст</p>
-</div>
 </body>
 </html>

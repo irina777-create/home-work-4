@@ -20,50 +20,60 @@
     </nav>
 </header>
 <main class="main">
-    <h1>Welcome to Home work-4 04</h1>
+    <div> <h1>Welcome to Home work-4 </h1>
+        <p>
+            This is the main content of the home-work. Go to
+            <a
+                    href="https://google.com"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    id="linkGoogle"
+                    class="link link--google"
+            >Google</a
+            >. Go to
+            <a
+                    href="https://hillel.ua"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    id="linkHillel"
+                    class="link"
+            >Hillel</a
+            >
+        </p>
+        <section class="ocean">
+            <h2>Lesson Objectives</h2>
+            <ul>
+                <li>Understand the basics of HTML structure.</li>
+                <li>Learn how to create a simple webpage.</li>
+                <li>Explore the use of CSS for styling.</li>
+                <li>Implement navigation and footer sections.</li>
+                <li>Practice creating lists and sections in HTML.</li>
+            </ul>
+        </section>
 
-    <p>
-        This is the main content of the home-work. Go to
-        <a
-                href="https://google.com"
-                rel="noopener noreferrer"
-                target="_blank"
-                id="linkGoogle"
-                class="link link--google"
-        >Google</a
-        >. Go to
-        <a
-                href="https://hillel.ua"
-                rel="noopener noreferrer"
-                target="_blank"
-                id="linkHillel"
-                class="link"
-        >Hillel</a
-        >
-    </p>
-    <section class="ocean">
-        <h2>Lesson Objectives</h2>
-        <ul>
-            <li>Understand the basics of HTML structure.</li>
-            <li>Learn how to create a simple webpage.</li>
-            <li>Explore the use of CSS for styling.</li>
-            <li>Implement navigation and footer sections.</li>
-            <li>Practice creating lists and sections in HTML.</li>
-        </ul>
-    </section>
-    <ul class="list list--unordered">
-        <li class="list__item">Item 1</li>
-        <li class="list__item">Item 2</li>
-        <li class="list__item">Item 3</li>
-        <li class="list__item">Item 4</li>
-    </ul>
+    </div>
 
-    <ol class="list list--ordered">
-        <li class="list__item">First</li>
-        <li class="list__item">Second</li>
-        <li class="list__item">Third</li>
-        <li class="list__item">Fourth</li>
-    </ol>
+
+    <div>
+        <p>
+            Цей абзац є безпосереднім дочірнім елементом блоку div.
+            Тому до нього застосовується CSS-селектор div > p.
+            Вага цього селектора дорівнює 2.
+        </p>
+    </div>
+
+    <div>
+        <section>
+            <p>
+                Цей абзац знаходиться всередині section, тому правило
+                div > p до нього не застосовується.
+            </p>
+        </section>
+    </div>
+
+
+
+
 </main>
 <footer class="footer">
     <p>&copy; 2024 Lesson 04. All rights reserved.</p>
